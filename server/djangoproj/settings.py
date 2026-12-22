@@ -139,3 +139,6 @@ STATICFILES_DIRS = []
 
 TEMPLATES[0]['DIRS'] = [os.path.join(BASE_DIR, 'frontend/static')]
 STATICFILES_DIRS = [os.path.join(BASE_DIR, 'frontend/static')]
+
+TEMPLATES[0]['DIRS'] = [os.path.join(BASE_DIR, 'frontend/static'), os.path.join(BASE_DIR, 'frontend/build')]
+STATICFILES_DIRS = [os.path.join(BASE_DIR, 'frontend/static'), os.path.join(BASE_DIR, 'frontend/build/static')]
